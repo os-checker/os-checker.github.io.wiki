@@ -1,10 +1,10 @@
 
 
-## 如何使用/我应该做什么？
+# 如何使用/我应该做什么？
 
 **对于使用者来说，你只需要改动本仓库的 [repos.yaml](https://github.com/os-checker/os-checker.github.io/blob/main/repos.yaml) 文件，然后等待 CI 检查完，最后前往 [os-checker.github.io](https://os-checker.github.io/) 网页查看检查结果。**
 
-## 如何添加配置？
+# 如何添加配置？
 
 示例：
 
