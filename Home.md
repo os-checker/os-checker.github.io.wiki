@@ -17,4 +17,4 @@ os-checker 由以下四个部分组成：
 
 # 使用说明
 
-os‐checker (CLI 和 WebUI) 使用说明
+[os‐checker (CLI 和 WebUI) 使用说明](https://github.com/os-checker/os-checker.github.io/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
