@@ -14,3 +14,7 @@ os-checker 由以下四个部分组成：
   * `clippy` 表示运行 `cargo clippy` 来检查代码是否含有编译错误、是否编写地道的 Rust 代码
   * 以及其他静态代码检查工具（尚在开发中）
 * 输出检查结果：目前主要面向 WebUI 来提供 JSON 数据
+
+# 使用说明
+
+os‐checker (CLI 和 WebUI) 使用说明
